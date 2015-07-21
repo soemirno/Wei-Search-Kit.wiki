@@ -10,3 +10,6 @@ The net result is my mind often switches from development mode to Windows manage
 ## webbrowser addressbar / spotlight search
 
 ## navigating in the webbrowser 
+
+## methods on top
+Looking for senders and implementors is the way to navigate smalltalk code. Class hierarchy is important, but in the end we want to know what message we can send to an object.
