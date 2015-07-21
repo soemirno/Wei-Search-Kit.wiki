@@ -1,6 +1,7 @@
-What problems are we trying to solve for va smalltalk with this project?
+## What problems am I trying to solve for va smalltalk with this project?
 
 * The large number of open browsers that seem to emerge during the day.
 * The randomness of the open browsers. There is no link beween the Windows. There is no consistency in location on screen.
 * The need to use the mouse almost all the time.
 * The lack of a useful starting point I can return to if I get lost.
+
