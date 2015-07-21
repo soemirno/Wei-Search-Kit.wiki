@@ -7,3 +7,6 @@
 
 The net result is my mind often switches from development mode to Windows manager mode and back, and this breaks the flow.
 
+## webbrowser addressbar / spotlight search
+
+## navigating in the webbrowser 
