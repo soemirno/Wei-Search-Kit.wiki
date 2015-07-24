@@ -5,7 +5,7 @@
 * The need to use the mouse almost all the time.
 * The lack of a useful starting point I can return to if I get lost.
 
-The net result is my mind often switches from development mode to Windows manager mode and back, and this breaks the flow. I want the IDE to help me with the flow by keeping track of what I'm doing and provide decent options for my next move.
+The net result is my mind often switches from development mode to Windows manager mode and back, and this breaks the flow. I want the IDE to help me with the flow by keeping track of what I'm doing and providing decent options for my next move without getting in the way.
 
 
 ## webbrowser addressbar / spotlight search
